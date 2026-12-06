@@ -41,6 +41,10 @@ const redirecionamentos = {
   '/blog/plano-de-saude-tabela-de-precos-2026-guia-completo-para-escolher-o-melhor': '/blog/plano-de-saude-tabela-de-precos/',
   // Post removido (Santa Casa não está no portfólio de operadoras)
   '/blog/plano-de-saude-santa-casa': '/blog/',
+  // URLs do site antigo que ainda recebem visita (404 no GA4)
+  '/bradesco-2': '/servicos/bradesco-saude/',
+  '/porto-2': '/servicos/porto-seguro-saude/',
+  '/amil-2': '/servicos/amil/',
 };
 
 // Links de WhatsApp e telefone escritos em markdown (posts) ganham target, rel e os

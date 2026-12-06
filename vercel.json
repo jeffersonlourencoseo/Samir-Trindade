@@ -1,6 +1,36 @@
 {
   "redirects": [
     {
+      "source": "/bradesco-2",
+      "destination": "/servicos/bradesco-saude/",
+      "statusCode": 301
+    },
+    {
+      "source": "/bradesco-2/",
+      "destination": "/servicos/bradesco-saude/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porto-2",
+      "destination": "/servicos/porto-seguro-saude/",
+      "statusCode": 301
+    },
+    {
+      "source": "/porto-2/",
+      "destination": "/servicos/porto-seguro-saude/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amil-2",
+      "destination": "/servicos/amil/",
+      "statusCode": 301
+    },
+    {
+      "source": "/amil-2/",
+      "destination": "/servicos/amil/",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/plano-de-saude-unimed-preco",
       "destination": "/blog/valor-de-um-plano-de-saude-unimed/",
       "statusCode": 301
