@@ -79,6 +79,8 @@ Não conte com uma redução que só foi dita em conversa. Peça a condição no
 6. **Abrangência:** em quais cidades o plano atende.
 7. **Tipo de contrato:** [individual ou familiar](/servicos/plano-de-saude-individual-e-familiar/), [MEI](/servicos/plano-de-saude-mei/), [por adesão](/blog/plano-de-saude-por-adesao/) ou [empresarial](/servicos/plano-empresarial-de-saude/).
 
+Para saber o que o plano só ambulatorial cobre numa urgência, leia [plano ambulatorial e pronto-socorro](/blog/plano-ambulatorial-pronto-socorro-urgencia-emergencia/).
+
 ## Como o corretor ajuda
 
 Duas propostas com o mesmo nome de segmentação podem ter maternidades, acomodação e carências bem diferentes. Eu comparo esses pontos lado a lado, de acordo com as idades, a sua região no Rio e os hospitais que você prefere. A cotação e a contratação pelo corretor não têm custo extra.

@@ -62,6 +62,8 @@ Com isso, o corretor compara as operadoras e mostra o valor real para o seu caso
 
 Para dicas de economia, leia [plano de saúde barato no Rio de Janeiro](/blog/plano-de-saude-barato-rj/). Para entender faixas e reajuste, veja [plano de saúde: tabela de preços](/blog/plano-de-saude-tabela-de-precos/).
 
+Para entender como a cobrança por uso muda o custo, veja [coparticipação e franquia no plano de saúde](/blog/coparticipacao-e-franquia-plano-de-saude/).
+
 ## Cotação gratuita com o Samir
 
 O [Samir Trindade](/sobre/) é corretor credenciado ANS (73719199730). A cotação e a contratação não têm custo extra para você, no escritório na Av. Rio Branco, 108, 21º andar, Centro, ou 100% online.

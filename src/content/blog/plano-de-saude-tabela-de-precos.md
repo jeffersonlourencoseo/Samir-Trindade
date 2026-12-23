@@ -106,6 +106,8 @@ Um corretor de plano de saúde compara as tabelas de várias operadoras ao mesmo
 
 Quer saber quanto custa um plano para você, sua família ou sua empresa? [Fale com o corretor Samir Trindade](/contato/) e peça uma cotação gratuita.
 
+Outro ponto que pesa no custo é a cobrança por uso. Veja [coparticipação e franquia no plano de saúde](/blog/coparticipacao-e-franquia-plano-de-saude/).
+
 ## Perguntas frequentes sobre plano de saúde e tabela de preços
 
 ### O que é a tabela de preços do plano de saúde?

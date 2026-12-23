@@ -91,6 +91,8 @@ Se o beneficiário acredita que a carência aplicada está incorreta ou abusiva,
 
 Também é possível tentar uma negociação direta com a operadora, explicando a situação e solicitando redução ou eliminação da carência, especialmente em casos de urgência comprovada. Algumas empresas são flexíveis para manter a satisfação do cliente, principalmente quando há justificativas médicas. Buscar orientação jurídica pode ser uma alternativa em casos mais complexos.
 
+Para ver o que cada tipo de plano cobre numa urgência, leia [plano ambulatorial e pronto-socorro](/blog/plano-ambulatorial-pronto-socorro-urgencia-emergencia/).
+
 ## FAQ sobre carência para plano de saúde
 
 ### O que é carência para plano de saúde?
